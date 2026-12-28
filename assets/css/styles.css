@@ -787,6 +787,99 @@ button:hover > .arrow { width: 2.75rem; }
 .trio__item .body { font-size: 1rem; }
 .trio__more { margin-top: clamp(2.5rem, 5vw, 4rem); }
 
+/* Story: the page's text scrolls by on one side while the house stays in view on the other */
+.story {
+  --section: clamp(4.5rem, 10vw, 10.5rem);
+  display: grid;
+  grid-template-columns: minmax(0, 23fr) minmax(0, 27fr);
+}
+.story__text { grid-area: 1 / 1; min-width: 0; }
+.story__view { grid-area: 1 / 2; min-width: 0; }
+.story__text .wrap {
+  max-width: none;
+  padding-inline: max(var(--gutter), calc((100cqw - var(--max)) / 2 + var(--gutter))) clamp(2rem, 4.5vw, 5rem);
+}
+.plan {
+  position: sticky;
+  top: 0;
+  height: 100vh;
+  height: 100svh;
+  overflow: hidden;
+  background: var(--paper);
+}
+.plan > img,
+.plan > canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  object-fit: cover;
+  object-position: 62% 62%;
+}
+.plan > canvas { opacity: 0; }
+.plan__caption {
+  position: absolute;
+  z-index: 2;
+  inset: auto 0 0;
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1.5rem;
+  padding: 5rem var(--gutter) var(--gutter);
+  color: #fff;
+  background: linear-gradient(transparent, rgba(14, 13, 14, 0.5));
+  transition: color 0.6s ease;
+}
+.plan__title { font-family: var(--serif); font-size: clamp(1.25rem, 1.05rem + 0.65vw, 1.625rem); line-height: 1.25; }
+.plan__meta { font-size: 0.6875rem; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; }
+.plan.is-drawn .plan__caption { color: var(--ink); background: linear-gradient(transparent, var(--paper) 62%); }
+.plan::before {                          /* the drawing fades into the page instead of ending at an edge */
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  z-index: 1;
+  width: 14%;
+  background: linear-gradient(to right, var(--paper), transparent);
+  opacity: 0;
+  transition: opacity 0.8s ease;
+  pointer-events: none;
+}
+.plan.is-drawn::before { opacity: 1; }
+.plan.is-drawn .plan__meta { color: var(--ink-3); }
+
+.story .section--deep { background: none; }
+.story .display { font-size: clamp(2.125rem, 1.1rem + 2.35vw, 3.5rem); }
+.story .intro__statement,
+.story .intro__body { grid-column: 1 / -1; }
+.story .intro__body { margin-top: clamp(2rem, 3vw, 3rem); }
+.story .features { row-gap: clamp(3.5rem, 8vw, 8rem); }
+.story .features > :nth-child(n) { grid-column: 1 / -1; margin-top: 0; }
+.story .features > :nth-child(2) { grid-column: 1 / span 9; }
+.story .features > :nth-child(3) { grid-column: 3 / span 10; }
+.story .quote { text-align: left; }
+.story .quote blockquote { margin-inline: 0; font-size: clamp(1.625rem, 1rem + 1.45vw, 2.5rem); }
+.story .quote figcaption { justify-content: flex-start; }
+.story .press__item {
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas: "outlet arrow" "title title" "date date";
+  row-gap: 0.6rem;
+}
+.story .trio { grid-template-columns: 1fr; }
+.story .trio__num { margin-bottom: 1.5rem; }
+
+/* One column: the house stays at the top and the text passes below it */
+@media (max-width: 56rem) and (orientation: portrait), (max-width: 40rem) {
+  .story { display: block; }
+  .story__view { position: sticky; top: 0; z-index: 2; }
+  .plan { position: relative; height: 40vh; height: 40svh; border-bottom: 1px solid var(--line); }
+  .plan__caption { padding: 3rem var(--gutter) 0.9rem; }
+  .story__text .wrap { padding-inline: var(--gutter); }
+  .story .features > :nth-child(n) { grid-column: 1 / -1; }
+  .story [id],
+  .story__text a { scroll-margin-top: calc(40svh + 1rem); }
+}
+
 /* Closing call to action */
 .cta { text-align: center; }
 .cta .eyebrow { margin-bottom: clamp(1.25rem, 2vw, 2rem); }

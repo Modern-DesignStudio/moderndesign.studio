@@ -77,137 +77,151 @@
       </div>
     </section>
 
-    <!-- INTRODUCTION — the studio's statement -->
-    <section class="section">
-      <div class="wrap grid">
-        <p class="eyebrow intro__eyebrow" data-reveal>About</p>
-        <h1 class="display intro__statement" data-slot data-lines="3" data-reveal>Custom modern homes, designed and built with care in Dallas.</h1>
-        <div class="intro__body" data-reveal>
-          <p class="lede" data-slot data-lines="4">Modern Design Studio takes each home from the first sketch to the final detail. Natural materials, generous daylight and a close connection to the outdoors shape everything we make, and every home is built for the way its owners live.</p>
-          <a class="link" href="about.html">About us <span class="arrow"></span></a>
+    <!-- STORY — the page's text and projects scroll by on the left while, on the right, the Lyre street photo stays
+         in view and turns into its floor plan (assets/js/plan.js). On phones the photo stays at the top instead. -->
+    <div class="story" data-plan-track>
+      <div class="story__view">
+        <div class="plan" data-plan="assets/images/lyre/plan/">
+          <img src="assets/images/lyre/plan/photo.webp" width="2016" height="1512" alt="Lyre seen from the street. As you scroll, the photo turns into a drawing, lifts apart and becomes the floor plan." loading="lazy" decoding="async">
+          <canvas aria-hidden="true"></canvas>
+          <a class="plan__caption" href="lyre.html"><span class="plan__title">Lyre</span> <span class="plan__meta">Dallas, Texas</span></a>
         </div>
       </div>
-    </section>
 
-    <!-- SELECTED WORK — four featured projects -->
-    <section class="section section--flush-top">
-      <div class="wrap">
-        <div class="section-head">
-          <h2 class="eyebrow">Selected Work</h2>
-          <a class="link" href="work.html">All projects <span class="arrow"></span></a>
-        </div>
-
-        <div class="features">
-          <a class="card" href="groveland.html" data-reveal>
-            <figure class="media media--16x9"><img src="assets/images/groveland/groveland-07.jpg" srcset="assets/images/groveland/groveland-07-sm.jpg 1000w, assets/images/groveland/groveland-07.jpg 2400w" sizes="100vw" width="2400" height="1696" alt="Courtyard at dusk seen through the trees" loading="lazy" decoding="async"></figure>
-            <div class="card__caption">
-              <h3 class="card__title" data-slot="title">Groveland</h3>
-              <p class="card__meta" data-slot="short">Dallas, Texas</p>
+      <div class="story__text">
+        <!-- INTRODUCTION — the studio's statement -->
+        <section class="section">
+          <div class="wrap grid">
+            <p class="eyebrow intro__eyebrow" data-reveal>About</p>
+            <h1 class="display intro__statement" data-slot data-lines="3" data-reveal>Custom modern homes, designed and built with care in Dallas.</h1>
+            <div class="intro__body" data-reveal>
+              <p class="lede" data-slot data-lines="4">Modern Design Studio takes each home from the first sketch to the final detail. Natural materials, generous daylight and a close connection to the outdoors shape everything we make, and every home is built for the way its owners live.</p>
+              <a class="link" href="about.html">About us <span class="arrow"></span></a>
             </div>
-          </a>
+          </div>
+        </section>
 
-          <a class="card" href="la-vista.html" data-reveal>
-            <figure class="media media--4x5"><img src="assets/images/la-vista/la-vista-08.jpg" width="1024" height="1536" alt="Double-height living room seen from the stair" loading="lazy" decoding="async"></figure>
-            <div class="card__caption">
-              <h3 class="card__title" data-slot="title">La Vista</h3>
-              <p class="card__meta" data-slot="short">Dallas, Texas</p>
+        <!-- SELECTED WORK — four featured projects -->
+        <section class="section section--flush-top">
+          <div class="wrap">
+            <div class="section-head">
+              <h2 class="eyebrow">Selected Work</h2>
+              <a class="link" href="work.html">All projects <span class="arrow"></span></a>
             </div>
-          </a>
 
-          <a class="card" href="san-leandro.html" data-reveal>
-            <figure class="media media--3x2"><img src="assets/images/san-leandro/san-leandro-05.jpg" srcset="assets/images/san-leandro/san-leandro-05-sm.jpg 1000w, assets/images/san-leandro/san-leandro-05.jpg 2400w" sizes="(max-width: 48rem) 100vw, 50vw" width="2400" height="1800" alt="Covered patio at dusk looking into the living room" loading="lazy" decoding="async"></figure>
-            <div class="card__caption">
-              <h3 class="card__title" data-slot="title">San Leandro</h3>
-              <p class="card__meta" data-slot="short">Dallas, Texas</p>
-            </div>
-          </a>
+            <div class="features">
+              <a class="card" href="groveland.html" data-reveal>
+                <figure class="media media--16x9"><img src="assets/images/groveland/groveland-07.jpg" srcset="assets/images/groveland/groveland-07-sm.jpg 1000w, assets/images/groveland/groveland-07.jpg 2400w" sizes="100vw" width="2400" height="1696" alt="Courtyard at dusk seen through the trees" loading="lazy" decoding="async"></figure>
+                <div class="card__caption">
+                  <h3 class="card__title" data-slot="title">Groveland</h3>
+                  <p class="card__meta" data-slot="short">Dallas, Texas</p>
+                </div>
+              </a>
 
-          <a class="card" href="daytonia.html" data-reveal>
-            <figure class="media media--16x9"><img src="assets/images/daytonia/daytonia-02.jpg" srcset="assets/images/daytonia/daytonia-02-sm.jpg 1000w, assets/images/daytonia/daytonia-02.jpg 2034w" sizes="100vw" width="2034" height="1356" alt="Rear glass wall under a cedar-lined roof overhang at dusk" loading="lazy" decoding="async"></figure>
-            <div class="card__caption">
-              <h3 class="card__title" data-slot="title">Daytonia</h3>
-              <p class="card__meta" data-slot="short">Dallas, Texas</p>
+              <a class="card" href="la-vista.html" data-reveal>
+                <figure class="media media--4x5"><img src="assets/images/la-vista/la-vista-08.jpg" width="1024" height="1536" alt="Double-height living room seen from the stair" loading="lazy" decoding="async"></figure>
+                <div class="card__caption">
+                  <h3 class="card__title" data-slot="title">La Vista</h3>
+                  <p class="card__meta" data-slot="short">Dallas, Texas</p>
+                </div>
+              </a>
+
+              <a class="card" href="san-leandro.html" data-reveal>
+                <figure class="media media--3x2"><img src="assets/images/san-leandro/san-leandro-05.jpg" srcset="assets/images/san-leandro/san-leandro-05-sm.jpg 1000w, assets/images/san-leandro/san-leandro-05.jpg 2400w" sizes="(max-width: 48rem) 100vw, 50vw" width="2400" height="1800" alt="Covered patio at dusk looking into the living room" loading="lazy" decoding="async"></figure>
+                <div class="card__caption">
+                  <h3 class="card__title" data-slot="title">San Leandro</h3>
+                  <p class="card__meta" data-slot="short">Dallas, Texas</p>
+                </div>
+              </a>
+
+              <a class="card" href="daytonia.html" data-reveal>
+                <figure class="media media--16x9"><img src="assets/images/daytonia/daytonia-02.jpg" srcset="assets/images/daytonia/daytonia-02-sm.jpg 1000w, assets/images/daytonia/daytonia-02.jpg 2034w" sizes="100vw" width="2034" height="1356" alt="Rear glass wall under a cedar-lined roof overhang at dusk" loading="lazy" decoding="async"></figure>
+                <div class="card__caption">
+                  <h3 class="card__title" data-slot="title">Daytonia</h3>
+                  <p class="card__meta" data-slot="short">Dallas, Texas</p>
+                </div>
+              </a>
             </div>
-          </a>
-        </div>
+          </div>
+        </section>
+
+        <!-- QUOTE -->
+        <section class="section quote center">
+          <figure class="wrap" data-reveal>
+            <blockquote data-slot data-lines="3">“A 13-foot wall along the patio with tall sliding doors, seamless transoms, no visible headers and an 8-foot overhang with a Douglas fir finish erase the division between indoors and outdoors.”</blockquote>
+            <figcaption><span class="label" data-slot="short">Dallas Builders Association, on Groveland</span></figcaption>
+          </figure>
+        </section>
+
+        <!-- PRESS -->
+        <section class="section" id="press">
+          <div class="wrap">
+            <div class="section-head">
+              <h2 class="eyebrow">Press</h2>
+              <a class="link" href="journal.html">Journal <span class="arrow"></span></a>
+            </div>
+            <div class="press">
+              <a class="press__item" href="https://candysdirt.com/2020/01/15/modern-design-brothers-build-masterpiece-in-east-dallas-hippest-hood/" target="_blank" rel="noopener" data-reveal>
+                <span class="label press__outlet">CandysDirt</span>
+                <span class="subheading press__title">Modern Design Brothers Build Masterpiece in East Dallas’ Hippest Hood</span>
+                <time class="meta press__date" datetime="2020-01-15">15 January 2020</time>
+                <span class="arrow" style="transform: rotate(-45deg)"></span>
+              </a>
+              <a class="press__item" href="https://www.dallasnews.com/sponsored/real-estate/2019/11/17/modern-design-brothers-touts-four-bedroom-design-near-white-rock-lake/" target="_blank" rel="noopener" data-reveal>
+                <span class="label press__outlet">The Dallas Morning News</span>
+                <span class="subheading press__title">Modern Design Brothers touts four-bedroom design near White Rock Lake</span>
+                <time class="meta press__date" datetime="2019-11-17">17 November 2019</time>
+                <span class="arrow" style="transform: rotate(-45deg)"></span>
+              </a>
+              <a class="press__item" href="https://candysdirt.com/2019/11/15/dallas-builders-association-member-spotlight-modern-design-brothers/" target="_blank" rel="noopener" data-reveal>
+                <span class="label press__outlet">CandysDirt</span>
+                <span class="subheading press__title">Dallas Builders Association Member Spotlight: Modern Design Brothers</span>
+                <time class="meta press__date" datetime="2019-11-15">15 November 2019</time>
+                <span class="arrow" style="transform: rotate(-45deg)"></span>
+              </a>
+              <a class="press__item" href="https://dallasbuilders.com/home-of-the-week-modern-design-brothers/" target="_blank" rel="noopener" data-reveal>
+                <span class="label press__outlet">Dallas Builders Association</span>
+                <span class="subheading press__title">Home of the Week: Modern Design Brothers</span>
+                <time class="meta press__date" datetime="2019-11">November 2019</time>
+                <span class="arrow" style="transform: rotate(-45deg)"></span>
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <!-- PHILOSOPHY — three principles (full text on the About page) -->
+        <section class="section section--deep">
+          <div class="wrap">
+            <div class="section-head">
+              <h2 class="eyebrow">Philosophy</h2>
+              <a class="link" href="about.html#philosophy">Our philosophy <span class="arrow"></span></a>
+            </div>
+
+            <div class="trio">
+              <article class="trio__item" data-reveal>
+                <span class="trio__num">01</span>
+                <h3 class="subheading">Hands-on home-building</h3>
+                <p class="body">From the design of the home to the selection of subcontractors to the choice of materials to the actual construction, we are personally involved.</p>
+              </article>
+              <article class="trio__item" data-reveal>
+                <span class="trio__num">02</span>
+                <h3 class="subheading">Natural homes</h3>
+                <p class="body">Whether it’s energy efficiency, natural materials, or a connection to the outdoors, we think natural is better.</p>
+              </article>
+              <article class="trio__item" data-reveal>
+                <span class="trio__num">03</span>
+                <h3 class="subheading">Built for your life</h3>
+                <p class="body">We specialize in custom homes because every person and family is unique. Their homes should match.</p>
+              </article>
+            </div>
+          </div>
+        </section>
       </div>
-    </section>
+    </div>
 
     <!-- FULL-WIDTH IMAGE -->
     <section class="band" data-reveal>
       <figure class="media"><img src="assets/images/groveland/groveland-24.jpg" srcset="assets/images/groveland/groveland-24-sm.jpg 1000w, assets/images/groveland/groveland-24.jpg 2400w" sizes="100vw" width="2400" height="1600" alt="Glass wall and cedar soffit along the rear terrace" loading="lazy" decoding="async"></figure>
-    </section>
-
-    <!-- QUOTE -->
-    <section class="section quote center">
-      <figure class="wrap" data-reveal>
-        <blockquote data-slot data-lines="3">“A 13-foot wall along the patio with tall sliding doors, seamless transoms, no visible headers and an 8-foot overhang with a Douglas fir finish erase the division between indoors and outdoors.”</blockquote>
-        <figcaption><span class="label" data-slot="short">Dallas Builders Association, on Groveland</span></figcaption>
-      </figure>
-    </section>
-
-    <!-- PRESS -->
-    <section class="section" id="press">
-      <div class="wrap">
-        <div class="section-head">
-          <h2 class="eyebrow">Press</h2>
-          <a class="link" href="journal.html">Journal <span class="arrow"></span></a>
-        </div>
-        <div class="press">
-          <a class="press__item" href="https://candysdirt.com/2020/01/15/modern-design-brothers-build-masterpiece-in-east-dallas-hippest-hood/" target="_blank" rel="noopener" data-reveal>
-            <span class="label press__outlet">CandysDirt</span>
-            <span class="subheading press__title">Modern Design Brothers Build Masterpiece in East Dallas’ Hippest Hood</span>
-            <time class="meta press__date" datetime="2020-01-15">15 January 2020</time>
-            <span class="arrow" style="transform: rotate(-45deg)"></span>
-          </a>
-          <a class="press__item" href="https://www.dallasnews.com/sponsored/real-estate/2019/11/17/modern-design-brothers-touts-four-bedroom-design-near-white-rock-lake/" target="_blank" rel="noopener" data-reveal>
-            <span class="label press__outlet">The Dallas Morning News</span>
-            <span class="subheading press__title">Modern Design Brothers touts four-bedroom design near White Rock Lake</span>
-            <time class="meta press__date" datetime="2019-11-17">17 November 2019</time>
-            <span class="arrow" style="transform: rotate(-45deg)"></span>
-          </a>
-          <a class="press__item" href="https://candysdirt.com/2019/11/15/dallas-builders-association-member-spotlight-modern-design-brothers/" target="_blank" rel="noopener" data-reveal>
-            <span class="label press__outlet">CandysDirt</span>
-            <span class="subheading press__title">Dallas Builders Association Member Spotlight: Modern Design Brothers</span>
-            <time class="meta press__date" datetime="2019-11-15">15 November 2019</time>
-            <span class="arrow" style="transform: rotate(-45deg)"></span>
-          </a>
-          <a class="press__item" href="https://dallasbuilders.com/home-of-the-week-modern-design-brothers/" target="_blank" rel="noopener" data-reveal>
-            <span class="label press__outlet">Dallas Builders Association</span>
-            <span class="subheading press__title">Home of the Week: Modern Design Brothers</span>
-            <time class="meta press__date" datetime="2019-11">November 2019</time>
-            <span class="arrow" style="transform: rotate(-45deg)"></span>
-          </a>
-        </div>
-      </div>
-    </section>
-
-    <!-- PHILOSOPHY — three principles (full text on the About page) -->
-    <section class="section section--deep">
-      <div class="wrap">
-        <div class="section-head">
-          <h2 class="eyebrow">Philosophy</h2>
-          <a class="link" href="about.html#philosophy">Our philosophy <span class="arrow"></span></a>
-        </div>
-
-        <div class="trio">
-          <article class="trio__item" data-reveal>
-            <span class="trio__num">01</span>
-            <h3 class="subheading">Hands-on home-building</h3>
-            <p class="body">From the design of the home to the selection of subcontractors to the choice of materials to the actual construction, we are personally involved.</p>
-          </article>
-          <article class="trio__item" data-reveal>
-            <span class="trio__num">02</span>
-            <h3 class="subheading">Natural homes</h3>
-            <p class="body">Whether it’s energy efficiency, natural materials, or a connection to the outdoors, we think natural is better.</p>
-          </article>
-          <article class="trio__item" data-reveal>
-            <span class="trio__num">03</span>
-            <h3 class="subheading">Built for your life</h3>
-            <p class="body">We specialize in custom homes because every person and family is unique. Their homes should match.</p>
-          </article>
-        </div>
-      </div>
     </section>
 
     <!-- CALL TO ACTION -->
@@ -261,5 +275,6 @@
   <script src="assets/js/site.js"></script>
   <script src="assets/js/main.js"></script>
   <script src="assets/js/breeze.js"></script>
+  <script src="assets/js/plan.js"></script>
 </body>
 </html>
