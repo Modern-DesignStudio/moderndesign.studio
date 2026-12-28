@@ -61,12 +61,14 @@
 
   <main id="main">
 
-    <!-- HERO — one full-screen photo (the Lyre street front). Clicking it opens the Lyre project. -->
+    <!-- HERO — one full-screen photo (the Lyre street front), with a light breeze in the plants (assets/js/breeze.js). Clicking it opens the Lyre project. -->
     <section class="hero" data-hero aria-label="Featured project">
 
       <div class="hero__slide on-dark is-active">
         <a class="hero__link" href="lyre.html" aria-label="View project: Lyre">
-          <figure class="media media--fill media--dark"><img src="assets/images/lyre/lyre-01.jpg" srcset="assets/images/lyre/lyre-01-sm.jpg 1000w, assets/images/lyre/lyre-01.jpg 2016w" sizes="100vw" width="2016" height="1512" alt="Street front with wood siding and brick base among trees" fetchpriority="high" decoding="async"></figure>
+          <figure class="media media--fill media--dark"><img src="assets/images/lyre/lyre-01.jpg" srcset="assets/images/lyre/lyre-01-sm.jpg 1000w, assets/images/lyre/lyre-01.jpg 2016w" sizes="100vw" width="2016" height="1512" alt="Street front with wood siding and brick base among trees" fetchpriority="high" decoding="async">
+            <canvas data-breeze="assets/images/lyre/breeze/" aria-hidden="true"></canvas>
+          </figure>
           <div class="hero__caption">
             <p class="hero__title" data-slot="title">Lyre</p>
             <p class="hero__meta" data-slot="short">Dallas, Texas</p>
@@ -258,5 +260,6 @@
 
   <script src="assets/js/site.js"></script>
   <script src="assets/js/main.js"></script>
+  <script src="assets/js/breeze.js"></script>
 </body>
 </html>
